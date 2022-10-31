@@ -246,6 +246,9 @@ PRODUCT_PACKAGES += \
     android.hardware.sensor.stepcounter.prebuilt.xml \
     android.hardware.sensor.stepdetector.prebuilt.xml
 
+# Shipping API Level
+BOARD_SHIPPING_API_LEVEL := 31
+
 # SPL
 VENDOR_SECURITY_PATCH := 2023-12-01
 
