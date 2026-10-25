@@ -22,9 +22,6 @@ genfscon proc /sys/vm/min_free_kbytes                                           
 genfscon proc /net/wlan/driver                                                                                     u:object_r:proc_wlan_driver:s0
 
 # Wakeup
-genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:main_pmic/mt6357-charger-type-detection/power_supply/ac/wakeup  u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:main_pmic/mt6357-charger-type-detection/power_supply/usb/wakeup u:object_r:sysfs_wakeup:s0
-genfscon sysfs /devices/platform/10238000.gce/wakeup                                                                           u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11010000.spi/spi_master/spi1/spi1.0/wakeup                                                    u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11016000.i2c5/i2c-5/5-001a/power_supply/bq2560x-gauge/wakeup                                  u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11016000.i2c5/i2c-5/5-0047/wakeup                                                             u:object_r:sysfs_wakeup:s0
