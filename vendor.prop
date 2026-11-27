@@ -173,6 +173,3 @@ vendor.connsys.driver.ready=no
 wifi.direct.interface=p2p0
 wifi.interface=wlan0
 wifi.tethering.interface=ap0
-
-# ZRAM
-persist.sys.zram_enabled=1

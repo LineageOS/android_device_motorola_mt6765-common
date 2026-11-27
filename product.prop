@@ -32,3 +32,8 @@ ro.lmk.thrashing_limit=100
 ro.lmk.swap_free_low_percentage=20
 ro.lmk.swap_util_max=90
 ro.lmk.psi_complete_stall_ms=150
+
+# ZRAM
+mmd.zram.comp_algorithm=lz4
+mmd.zram.enabled=true
+mmd.zram.size=25%

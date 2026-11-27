@@ -140,7 +140,6 @@ PRODUCT_PACKAGES += \
     fstab.mt6765.ramdisk \
     fstab.mt6762 \
     fstab.mt6762.ramdisk \
-    fstab.zram \
     init.moto.fingerprint.rc \
     init.moto.hw.rc \
     init.moto.hw.sh \
