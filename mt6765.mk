@@ -178,7 +178,8 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayAnimation \
     FrameworkResOverlayCommon \
     LineageSDKOverlayCommon \
-    LineageSystemUIOverlayCommon
+    LineageSystemUIOverlayCommon \
+    NcmTetheringOverlay
 
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
