@@ -561,7 +561,7 @@ system_ext/etc/sysconfig/com.mediatek.ims.config.xml|6899a013c6dfd293b616be7dde1
 system_ext/framework/mediatek-ims-base.jar:system/framework/mediatek-ims-base.jar;BOOT_JAR|379037af7466fd3a25afd95cedecdfe005afe839
 system_ext/framework/mediatek-ims-extension-plugin.jar|a355792e0ad157f927df2a3f9a36c0196e828cd6
 system_ext/framework/mediatek-telephony-base.jar:system/framework/mediatek-telephony-base.jar;BOOT_JAR|138a5b5600a8a46e8d407d2654bee0c21d742624
-system_ext/priv-app/ImsService/ImsService.apk|2ab7de89728b43c3bf78a395153323e12470264d|3d47b56a0c103b2c2a57ac94852946852e27234e
+system_ext/priv-app/ImsService/ImsService.apk|2ab7de89728b43c3bf78a395153323e12470264d|d6b1511ee8619c5b5d8bf5ce275b9e0caad5710e
 system_ext/priv-app/MtkGbaService/MtkGbaService.apk|f7b8f38c7fb81dd47c30d6feee63ce8ff2f00fd4
 system_ext/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk|d20b88c787fed1348ae8709bf24e99537067ac6d
 
