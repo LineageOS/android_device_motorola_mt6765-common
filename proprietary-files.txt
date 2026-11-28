@@ -146,8 +146,8 @@ vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
 vendor/lib/egl/egl.cfg
 vendor/lib/egl/libEGL_mtk.so
 vendor/lib/egl/libGLES_meow.so
-vendor/lib/egl/libGLESv1_CM_mtk.so
-vendor/lib/egl/libGLESv2_mtk.so
+vendor/lib/egl/libGLESv1_CM_mtk.so;DISABLE_CHECKELF
+vendor/lib/egl/libGLESv2_mtk.so;DISABLE_CHECKELF
 vendor/lib/egl/libMEOW_data.so
 vendor/lib/egl/libMEOW_gift.so
 vendor/lib/egl/libMEOW_qt.so
@@ -157,13 +157,13 @@ vendor/lib/hw/gralloc.rogue.so;DISABLE_CHECKELF
 vendor/lib/libDefaultFpsActor.so
 vendor/lib/libFrameRecord.so
 vendor/lib/libged.so
-vendor/lib/libglslcompiler.so
+vendor/lib/libglslcompiler.so;DISABLE_CHECKELF
 vendor/lib/libgpu_aux.so
 vendor/lib/libgpud.so
 vendor/lib/libgralloc_extra.so
 vendor/lib/libgralloc_metadata.so
 vendor/lib/libgralloctypes_mtk.so
-vendor/lib/libIMGegl.so
+vendor/lib/libIMGegl.so;DISABLE_CHECKELF
 vendor/lib/libminiui.so
 vendor/lib/libmpvr.so
 vendor/lib/libNoFpsActor.so
@@ -171,7 +171,7 @@ vendor/lib/libpixelflinger.so
 vendor/lib/libPVRMtkutils.so;DISABLE_DEPS
 vendor/lib/libsrv_um.so;DISABLE_DEPS
 vendor/lib/libudf.so
-vendor/lib/libusc.so
+vendor/lib/libusc.so;DISABLE_CHECKELF
 vendor/lib/mt6765/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
 vendor/lib/mt6765/libpq_prot.so;SYMLINK=vendor/lib/libpq_prot.so
 vendor/lib/vendor.mediatek.hardware.pq@2.0.so
